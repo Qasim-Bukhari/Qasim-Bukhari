@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Qasim Bukhari
 
-<!--
-**Qasim-Bukhari/Qasim-Bukhari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science graduate interested in software engineering and building practical software solutions.
 
-Here are some ideas to get you started:
+I'm currently focused on strengthening my programming fundamentals, improving my software development skills, and developing projects that solve practical problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🎓 BS Computer Science graduate
+- 💻 Interested in Software Engineering and practical systems development
+- 🌱 Continuously learning and improving through hands-on projects
+- 📍 Karachi, Pakistan
+
+### Current Focus
+- Strengthening programming and problem-solving fundamentals
+- Building and improving software projects
+- Learning software design, development practices, and system architecture
+
+### Technologies I've Worked With
+JavaScript · Python · HTML · CSS · React · Next.js · Flutter · Node.js · MongoDB · Git
+
+### Connect
+- GitHub: [Qasim-Bukhari](https://github.com/Qasim-Bukhari)
